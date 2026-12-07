@@ -36,11 +36,13 @@ return [
     ],
 
     'mqtt' => [
-        'host' => env('MQTT_HOST', '127.0.0.1'),
-        'port' => (int) env('MQTT_PORT', 1883),
-        'client_id' => env('MQTT_CLIENT_ID', 'maggot-backend'),
-        'username' => env('MQTT_USERNAME', 'maggot_server'),
-        'password' => env('MQTT_PASSWORD', 'maggot_server_secret'),
+        'host'            => env('MQTT_HOST', '127.0.0.1'),
+        'port'            => env('MQTT_PORT', 8883),
+        'tls'             => env('MQTT_TLS', true),
+        'ca_file'         => env('MQTT_CA_FILE'),
+        'tls_verify_peer' => env('MQTT_TLS_VERIFY_PEER', true),
+        'username'        => env('MQTT_USERNAME'),
+        'password'        => env('MQTT_PASSWORD'),
     ],
 
 ];
